@@ -77,7 +77,7 @@ function poster(p){return p?IMG+'/w500'+p:''}
 
 function hero(m){
     if(!m)return;
-    const it = m._type || s.type; // Safely get type
+    const it = m._type || s.type; // Safely get typed from the user made by abdulmovieslololololol
     const b=backdrop(m.backdrop_path);
     if(b)$.hero.style.backgroundImage='url('+b+')';
     const t=it==='tv'?m.name||'':m.title||'';
